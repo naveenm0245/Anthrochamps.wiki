@@ -1,0 +1,2 @@
+Welcome to the Anthrochamps wiki!
+![bitmoji](https://sdk.bitmoji.com/render/panel/160768a1-c318-470c-b15f-ea898f9d4aef-b9a6c0e3-e438-407e-814a-f1070cdb66e8-v1.png?transparent=1&palette=1&width=246)![bitmoji](https://sdk.bitmoji.com/render/panel/160768a1-c318-470c-b15f-ea898f9d4aef-b9a6c0e3-e438-407e-814a-f1070cdb66e8-v1.png?transparent=1&palette=1&width=246)
